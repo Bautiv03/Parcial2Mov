@@ -1,0 +1,7 @@
+﻿[*.cs]
+
+# IDE0008: Usar un tipo explícito
+csharp_style_var_elsewhere = true
+
+# IDE0320: Hacer que la función anónima sea estática
+dotnet_diagnostic.IDE0320.severity = none
